@@ -1,16 +1,23 @@
-## Hi there 👋
+# Howdy, I'm CrimsonHarbor50
 
-<!--
-**CrimsonHarbor50/CrimsonHarbor50** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Minimal code, maximal vibes. QA engineer.
 
-Here are some ideas to get you started:
+> Hey all! Software architect — Portuguese & Russian speaker — trail running
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** `Go` · `C & Linux` · `Rust & WebAssembly` · `SQL` · `Swift` · `Python & Django`
+
+### A few things about me
+
+- 🗣️ Speaks Slovak & Portuguese
+- 🌱 Learning Dutch and Latvian
+
+### Currently
+
+- 🧪 Exploring type systems
+- 🔨 Building a static site generator
+
+### Off the clock
+
+- ⚡ My editor config is older than some of my repos.
+
+_Feel free to reach out if something here resonates._
